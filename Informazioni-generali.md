@@ -7,6 +7,6 @@ La preparazione e l'esecuzione della sostituzione della ruota non fanno parte de
 Reperire le specifiche di coppia/fissaggio per ciascun modello di veicolo nella tabella in fondo a questo documento. Applicare un leggero strato di grasso al cono del bullone o dado ruoto, solo se applicabile in base alla tabella.
 
 | Bullone per ruota | Dado ruota |
-| ----------------- | ---------- |
+| <p ><img src="Bullone-ruota.png" width="50" height="60" alt="Bullone-ruota"/></p> | ---------- |
 
 Ingrassare come indicato in tabella.
