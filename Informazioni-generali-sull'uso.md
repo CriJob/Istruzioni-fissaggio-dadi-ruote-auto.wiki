@@ -19,7 +19,7 @@ Con le ruote in acciaio e lega deve essere utilizzata la combinazione corretta d
 ruota hanno specifiche di coppia differenti. L'associazione errata tra bulloni della ruota e tipo di ruota può causare l'allentamento della ruota,
 la perdita di pressione dei pneumatici, una scarsa tenuta di strada del veicolo e la perdita di controllo del veicolo con conseguenti danni alle persone._
 
-| <p align="center"><img src="https://augustin-group.it/media/nextgenimages/media/catalog/product/cache/bca2459a218e84378be8850c4b109e2b/3/7/3790002OE_4.webp" width="50" height="60" alt="Bullone_accaio"/></p> | <p align="center"><img src="https://augustin-group.it/media/nextgenimages/media/catalog/product/cache/bca2459a218e84378be8850c4b109e2b/3/7/3790002OE_2_3.webp" width="50" height="60" alt="Bullone_lega"/></p> |
+| <p align="center"><img src="https://augustin-group.it/media/nextgenimages/media/catalog/product/cache/bca2459a218e84378be8850c4b109e2b/3/7/3790002OE_4.webp" width="50" height="60" alt="Bullone_accaio"/></p> | <p align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJxxhE2xmuilOGz_KTcq6LtpsM8ajou2FSHA&s" width="100" height="60" alt="Bullone_lega"/></p> |
 | -------------------------------- | ----------------------------- |
 | Bullone ruota cerchio in acciaio | Bullone ruota cerchio in lega |
 
