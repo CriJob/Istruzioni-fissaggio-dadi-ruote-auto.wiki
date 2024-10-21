@@ -8,7 +8,7 @@ Reperire le specifiche di coppia/fissaggio per ciascun modello di veicolo nella 
 
 | Bullone per ruota | Dado ruota |
 | ----------------- | ---------- |
-| <p ><img src="https://cdn.autodoc.de/thumb?id=2141160&m=0&n=0&lng=it&rev=94077840" width="50" height="60" alt="Bullone-ruota"/></p> | <p ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6czwDjlFSCF1uZV1yDYultPhC9ZRV6JJz3w&s" width="50" height="60" alt="Bullone-ruota"/></p> |
+| <p ><img src="https://cdn.autodoc.de/thumb?id=2141160&m=0&n=0&lng=it&rev=94077840" width="100" height="60" alt="Bullone-ruota"/></p> | <p ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6czwDjlFSCF1uZV1yDYultPhC9ZRV6JJz3w&s" width="50" height="60" alt="Bullone-ruota"/></p> |
 
 Ingrassare come indicato in tabella.
 
