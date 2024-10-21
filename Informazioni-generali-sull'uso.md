@@ -1,4 +1,4 @@
-# Informazioni generali sull'uso
+# Istruzioni di fissaggio delle viti o dei dati delle ruote
 Il presente catalogo dati contiene le istruzioni di fissaggio delle viti o dei dati delle ruote di ogni modello Opel.
 
 _Nota:
@@ -8,7 +8,7 @@ Reperire le specifiche di coppia/fissaggio per ciascun modello di veicolo nella 
 
 | Bullone per ruota | Dado ruota |
 | ----------------- | ---------- |
-| <p ><img src="https://cdn.autodoc.de/thumb?id=2141160&m=0&n=0&lng=it&rev=94077840" width="100" height="60" alt="Bullone-ruota"/></p> | <p ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6czwDjlFSCF1uZV1yDYultPhC9ZRV6JJz3w&s" width="50" height="60" alt="Bullone-ruota"/></p> |
+| <p ><img src="https://cdn.autodoc.de/thumb?id=2141160&m=0&n=0&lng=it&rev=94077840" width="100" height="60" alt="Bullone-ruota"/></p> | <p ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6czwDjlFSCF1uZV1yDYultPhC9ZRV6JJz3w&s" width="50" height="60" alt="Dado-ruota"/></p> |
 
 Ingrassare come indicato in tabella.
 
@@ -19,7 +19,7 @@ Con le ruote in acciaio e lega deve essere utilizzata la combinazione corretta d
 ruota hanno specifiche di coppia differenti. L'associazione errata tra bulloni della ruota e tipo di ruota può causare l'allentamento della ruota,
 la perdita di pressione dei pneumatici, una scarsa tenuta di strada del veicolo e la perdita di controllo del veicolo con conseguenti danni alle persone._
 
-| <p align="center"><img src="https://augustin-group.it/media/nextgenimages/media/catalog/product/cache/bca2459a218e84378be8850c4b109e2b/3/7/3790002OE_4.webp" width="50" height="60" alt="Opel_Logo"/></p> | <p align="center"><img src="https://augustin-group.it/media/nextgenimages/media/catalog/product/cache/bca2459a218e84378be8850c4b109e2b/3/7/3790002OE_2_3.webp" width="50" height="60" alt="Opel_Logo"/></p> |
+| <p align="center"><img src="https://augustin-group.it/media/nextgenimages/media/catalog/product/cache/bca2459a218e84378be8850c4b109e2b/3/7/3790002OE_4.webp" width="50" height="60" alt="Bullone_accaio"/></p> | <p align="center"><img src="https://augustin-group.it/media/nextgenimages/media/catalog/product/cache/bca2459a218e84378be8850c4b109e2b/3/7/3790002OE_2_3.webp" width="50" height="60" alt="Bullone_lega"/></p> |
 | -------------------------------- | ----------------------------- |
 | Bullone ruota cerchio in acciaio | Bullone ruota cerchio in lega |
 
@@ -28,7 +28,7 @@ la perdita di pressione dei pneumatici, una scarsa tenuta di strada del veicolo 
 Avvertenza:
 Prima di montare le ruote, rimuovere l'eventuale formazione di corrosione sulla superficie di supporto della ruota e sul tamburo del freno o sulla superficie di montaggio del disco. Il montaggio delle ruote con scarso contatto tra metallo e metallo sulle superfici di contatto può causare l'allentarsi dei dadi delle ruote. Ciò può causare la perdita di una ruota durante la marcia del veicolo e la conseguente perdita di controllo e probabili lesioni personali.
 
-<p align="center"><img src="https://www.imbriano.it/11294-large_default/mozzo-ruota-semiasse-40-x-40-mm.jpg" width="50" height="60" alt="Opel_Logo"/></p>
+<p align="center"><img src="https://www.imbriano.it/11294-large_default/mozzo-ruota-semiasse-40-x-40-mm.jpg" width="70" height="70" alt="Ruota_e_mozzo"/></p>
 
 Rimuovere ogni traccia di corrosione o materiale estraneo dalle superfici di accoppiamento della ruota (1) e del mozzo (2).
 
@@ -42,4 +42,4 @@ _Nota:_
 
 Serrare i dadi procedendo in modo uniforme e alternato con una chiave dinamometrica nella sequenza indicata, al fine di evitare un'eccessiva eccentricità.
 
-<p align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8t_RwYhc9PjwzCP7l0GzkUTU9DCwP7VL4TQ&s" width="50" height="60" alt="Opel_Logo"/></p>
+<p align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8t_RwYhc9PjwzCP7l0GzkUTU9DCwP7VL4TQ&s" width="300" height="300" alt="Procedimento"/></p>
