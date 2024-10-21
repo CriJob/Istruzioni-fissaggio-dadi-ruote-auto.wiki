@@ -1,4 +1,4 @@
-# Specifiche dispositivo di fissaggio
+# Tabella delle specifiche
 
 | Modello | Ostruzione | Bullone per ruota | Dado ruota | Grasso sul cono | Dati Tecnici |
 | ------- | :----------: | :-----------------: | :----------: | :---------------: | ------------ |
