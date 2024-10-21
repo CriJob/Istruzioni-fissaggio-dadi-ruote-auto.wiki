@@ -42,4 +42,4 @@ _Nota:_
 
 Serrare i dadi procedendo in modo uniforme e alternato con una chiave dinamometrica nella sequenza indicata, al fine di evitare un'eccessiva eccentricità.
 
-<p align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8t_RwYhc9PjwzCP7l0GzkUTU9DCwP7VL4TQ&s" width="300" height="300" alt="Procedimento"/></p>
+<p align="center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8t_RwYhc9PjwzCP7l0GzkUTU9DCwP7VL4TQ&s" width="300" height="300" alt="Procedimento"/><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKcBqC_HJYydDZ1gSIE3qHx8pzFm_XtlZKIEk5M7Fm4Jcn5RjNHW3FbjZoGlsJ9BF69II&usqp=CAU" width="300" height="300" alt="Procedimento"/></p>
