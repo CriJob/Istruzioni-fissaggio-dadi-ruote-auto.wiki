@@ -28,11 +28,12 @@ la perdita di pressione dei pneumatici, una scarsa tenuta di strada del veicolo 
 Avvertenza:
 Prima di montare le ruote, rimuovere l'eventuale formazione di corrosione sulla superficie di supporto della ruota e sul tamburo del freno o sulla superficie di montaggio del disco. Il montaggio delle ruote con scarso contatto tra metallo e metallo sulle superfici di contatto può causare l'allentarsi dei dadi delle ruote. Ciò può causare la perdita di una ruota durante la marcia del veicolo e la conseguente perdita di controllo e probabili lesioni personali.
 
-<p align="center"><img src="https://www.imbriano.it/11294-large_default/mozzo-ruota-semiasse-40-x-40-mm.jpg" width="70" height="70" alt="Ruota_e_mozzo"/></p>
+<p align="center"><img src="https://www.bremboparts.com/it/media/supportarticle/images/1000-1000-fix/1541201e-02d7-4795-99ca-50684956290e" width="250" height="210" alt="pulizia_ruota"/>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrLeK-Q8hW88Ua7zk5vJr6OfxMANv10hJsFVHmU_tIyhPspbEK9zAan85CvJZs-bhjBU&usqp=CAU" width="250" height="210" alt="pulizia_mozzo"/></p>
 
-Rimuovere ogni traccia di corrosione o materiale estraneo dalle superfici di accoppiamento della ruota (1) e del mozzo (2).
+Rimuovere ogni traccia di corrosione o materiale estraneo dalle superfici di accoppiamento della ruota e del mozzo.
 
-Applicare del grasso leggermente al centro della ruota (1).
+Applicare del grasso leggermente al centro della ruota.
 
 _Avvertenza:_
 
