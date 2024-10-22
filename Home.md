@@ -8,4 +8,4 @@ Questo catalogo mostra le specifiche per il fissaggio dei bulloni e dei dadi di 
 
 <meta name="keywords" content="Istruzioni, fissaggio, viti, dadi, ruote, auto, automobili, veicoli, opel">
 
-{{tag>[Istruzioni, fissaggio, viti, dadi, ruote, auto, automobili, veicoli, opel]}}
+:Istruzioni:fissaggio
