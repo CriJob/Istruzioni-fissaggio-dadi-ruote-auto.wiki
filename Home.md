@@ -7,5 +7,3 @@
 Questo catalogo mostra le specifiche per il fissaggio dei bulloni e dei dadi di ogni singolo modello Opel.
 
 <meta name="keywords" content="Istruzioni, fissaggio, viti, dadi, ruote, auto, automobili, veicoli, opel">
-
-:Istruzioni:fissaggio
