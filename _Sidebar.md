@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/CriJob/Istruzioni-fissaggio-dadi-ruote-auto/wiki)
 
-* [Catalogo dei dati](https://github.com/CriJob/Istruzioni-fissaggio-dadi-ruote-auto/wiki#catalogo-dei-dati)
+> > [Catalogo dei dati](https://github.com/CriJob/Istruzioni-fissaggio-dadi-ruote-auto/wiki#catalogo-dei-dati)
 
 **Informazioni sull'uso**
 
