@@ -1,5 +1,5 @@
 # Istruzioni di fissaggio delle viti o dei dati delle ruote
-Il presente catalogo dati contiene le istruzioni di fissaggio delle viti o dei dati delle ruote di ogni modello Opel.
+Il presente catalogo dati contiene le istruzioni di fissaggio delle viti o dei dati delle ruote di ogni modello Opel/Vauxhall.
 
 _Nota:
 La preparazione e l'esecuzione della sostituzione della ruota non fanno parte del presente catalogo. Seguire le istruzioni per la sostituzione della ruota riportate nel manuale di istruzioni per l'uso del rispettivo veicolo._
