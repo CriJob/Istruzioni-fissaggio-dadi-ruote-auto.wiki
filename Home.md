@@ -1,4 +1,5 @@
-# Catalogo dei dati
+# Catalogo dei dati![Screenshot 2024-10-29 184157](https://github.com/user-attachments/assets/ac2a8af0-a68b-4d0e-a393-15a157cd21a1)
+
 
 ## Istruzioni per il fissaggio delle viti/dei dadi delle ruote
 
