@@ -2,7 +2,7 @@
 
 ## **GitHub da Wikipedia**
 
-**GITHUB da Wikipedia**
+<p align="center"><b>GITHUB da Wikipedia</b></p>
 
 https://en.wikipedia.org/wiki/GitHub
 
@@ -108,6 +108,9 @@ history of all commits is kept and can be viewed</u> at a later time.
 -   Security Alerts of known Common Vulnerabilities and Exposures in
     different packages
 
+
+***
+
 https://it.wikipedia.org/wiki/GitHub
 
 GitHub è un servizio di hosting per progetti software, di proprietà
@@ -131,7 +134,7 @@ del repository.
 
 ## **Git da Wikipedia**
 
-**GIT da Wikipedia**
+<p align="center"><b>GIT da Wikipedia</b></p>
 
 https://en.wikipedia.org/wiki/Git
 
@@ -150,7 +153,7 @@ diventato uno degli strumenti di controllo versione più diffusi.
 
 ## **GitHub e Git da altri siti web**
 
-GITHUB E GIT
+<p align="center">GITHUB E GIT</p>
 
 ### boolean.careers
 
