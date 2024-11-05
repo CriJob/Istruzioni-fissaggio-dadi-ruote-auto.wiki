@@ -16,4 +16,4 @@
 
 >  [Specifiche dispositivo di fissaggio](https://github.com/CriJob/Istruzioni-fissaggio-dadi-ruote-auto/wiki/Specifiche-dispositivo-di-fissaggio)
 
-> >  [Tabella delle Secifiche](https://github.com/CriJob/Istruzioni-fissaggio-dadi-ruote-auto/wiki/Specifiche-dispositivo-di-fissaggio#tabella-delle-specifiche)
+> >  [Tabella delle Specifiche](https://github.com/CriJob/Istruzioni-fissaggio-dadi-ruote-auto/wiki/Specifiche-dispositivo-di-fissaggio#tabella-delle-specifiche)
